@@ -1,3 +1,4 @@
+# Prova 2 - Questão 5 - imagem_espelhada
 import numpy as np
 
 
