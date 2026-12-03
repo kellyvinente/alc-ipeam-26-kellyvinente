@@ -1,3 +1,4 @@
+# Testes da Questão 5 da Prova 2 - imagem_espelhada
 """Testes da funcao imagem_espelhada.
 
 Rodar na mesma pasta do arquivo alc_p2q5_kellyvinente.py:
